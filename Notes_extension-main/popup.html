@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Notes & To-Do</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Notes & To-Do</h2>
+
+    <div class="input-section">
+      <input type="text" id="note-input" placeholder="Add a new note...">
+      <select id="category-select">
+        <option value="General">General</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+      </select>
+      <select id="priority-select">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button id="add-btn">Add</button>
+    </div>
+
+    <input type="text" id="search-input" placeholder="Search notes...">
+
+    <ul id="notes-list"></ul>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
